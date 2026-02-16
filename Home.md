@@ -1,16 +1,48 @@
 Home
 SRIVISHNU TS edited this page · 2 revisions
 
-Machine Learning Assignment 1
+ Machine Learning Assignment 1
+GitHub Wiki Documentation
+ Overview
 
-Welcome to the documentation for Machine Learning Assignment 1. This repository covers fundamental machine learning concepts including Concept Learning, Decision Trees with Continuous Attributes, and the ID3 algorithm, with practical implementations in Python.
+Welcome to the documentation for Machine Learning Assignment 1. This repository covers essential machine learning concepts including Concept Learning, Decision Trees with Continuous Attributes, and the ID3 Algorithm, implemented and explained using Python.
 
-Navigate to Sections
+ Quick Navigation
 
- Concept Learning — Student Performance Classification
- Decision Tree — Placement Prediction
- ID3 Decision Tree — Medical Diagnosis
+👉  Concept Learning — Student Performance Classification
 
-About
+👉  Decision Tree (Continuous) — Placement Prediction
 
-This assignment demonstrates the implementation and analysis of core machine learning algorithms using Python. Each section explains the problem statement, methodology, algorithmic steps, and results, helping to understand how machine learning models learn from data and make predictions in real-world scenarios.
+👉  ID3 Algorithm — Medical Diagnosis
+
+ About This Assignment
+
+ Purpose
+
+This assignment focuses on the implementation and analysis of core machine learning algorithms using Python. It aims to build a strong foundation in how models learn from data and make decisions.
+
+ What You’ll Find Here
+
+Clear problem statements for each task
+
+Step-by-step algorithm explanations
+
+Python implementations of each method
+
+Results and observations for every experiment
+
+ Learning Goals
+
+Understand concept learning and hypothesis generation
+
+Learn how decision trees handle continuous attributes
+
+Implement and analyze the ID3 algorithm
+
+Improve analytical and problem-solving skills
+
+Practice technical documentation using GitHub Wiki
+
+ Summary
+
+This Wiki serves as a complete guide to the assignment, combining theory, implementation, and analysis. By working through these experiments, you gain practical insight into how machine learning algorithms extract patterns from data and make predictions in real-world applications.
