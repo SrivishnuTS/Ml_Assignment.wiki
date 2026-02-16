@@ -15,6 +15,8 @@ Welcome to the documentation for Machine Learning Assignment 1. This repository 
 
 
 👉  Decision Tree (Continuous) — Placement Prediction
+<img width="1028" height="664" alt="image" src="https://github.com/user-attachments/assets/ff6f8d93-e9da-4813-88bb-05f3a36df07f" />
+
 
 
 👉  ID3 Algorithm — Medical Diagnosis
