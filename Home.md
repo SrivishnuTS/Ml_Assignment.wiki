@@ -20,6 +20,8 @@ Welcome to the documentation for Machine Learning Assignment 1. This repository 
 
 
 👉  ID3 Algorithm — Medical Diagnosis
+<img width="1037" height="535" alt="image" src="https://github.com/user-attachments/assets/a0a7d10c-c0eb-4cee-bc4c-661a4b151207" />
+
 
  About This Assignment
 
