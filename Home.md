@@ -7,11 +7,15 @@ GitHub Wiki Documentation
 
 Welcome to the documentation for Machine Learning Assignment 1. This repository covers essential machine learning concepts including Concept Learning, Decision Trees with Continuous Attributes, and the ID3 Algorithm, implemented and explained using Python.
 
- Quick Navigation
+
 
 👉  Concept Learning — Student Performance Classification
 
+<img width="1078" height="651" alt="image" src="https://github.com/user-attachments/assets/144122df-b2b1-4595-9226-6df2d99cfe98" />
+
+
 👉  Decision Tree (Continuous) — Placement Prediction
+
 
 👉  ID3 Algorithm — Medical Diagnosis
 
